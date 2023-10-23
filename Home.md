@@ -4,7 +4,7 @@ Welcome to the FoolAIDetector wiki!
 
 [Alankrit]()
 
-[Morad]()
+[Morad](https://github.com/Tomtom1011/FoolAIDetector/wiki/Morad-Research)
 
 [Priya]()
 
