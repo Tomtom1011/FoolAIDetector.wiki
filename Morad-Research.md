@@ -4,7 +4,8 @@
 According to: https://chatonai.org/ai-image-detection-tools
 
 ## Brainstorm to overcome detectors:
-1. Adversarial Perturbations
+
+1. Adversarial Perturbations - https://ieeexplore.ieee.org/abstract/document/9207034
 2. Remove any watermarks
 3. Modify image metadata
 4. Add random noise
