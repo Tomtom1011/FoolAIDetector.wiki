@@ -3,9 +3,12 @@ Welcome to the FoolAIDetector wiki!
 # Research
 
 [Alankrit]()
+
 [Morad]()
+
 [Priya]()
-[Tom]()
+
+[Tom](https://github.com/Tomtom1011/FoolAIDetector/wiki/Tom-Research)
 
 # AI Detector
 
