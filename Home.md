@@ -6,7 +6,7 @@ Welcome to the FoolAIDetector wiki!
 
 [Morad](https://github.com/Tomtom1011/FoolAIDetector/wiki/Morad-Research)
 
-[Priya]()
+[Priya](https://github.com/Tomtom1011/FoolAIDetector/wiki/Priya-Research)
 
 [Tom](https://github.com/Tomtom1011/FoolAIDetector/wiki/Tom-Research)
 
